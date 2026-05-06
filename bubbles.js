@@ -53,7 +53,7 @@
     ctx.beginPath();
     ctx.arc(x, y, r, 0, Math.PI * 2);
     ctx.strokeStyle = ring;
-    ctx.lineWidth   = Math.max(1.5, r * 0.0005);
+    ctx.lineWidth   = Math.max(1.2, r * 0.000);
     ctx.stroke();
 
     /* ── 2. Inner body — clear with faint cool tint ── */
